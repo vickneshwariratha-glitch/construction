@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.overallimagescontent{
+ width: 90%;
+ margin: auto;
+}
+a{
+    color: black;
+}
+nav>img{
+    height: 80px;
+    width: 95px;
+
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+nav>ul{
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+}
+nav>ul>li{
+    list-style-type:none;
+    font-family: 'Oswald';
+    font-size: 500;
+}
+nav>button{
+    padding: 10px 23px 10px 5px;
+    background-color: orange;
+    border-radius: 30px;
+    border: none;
+}
+nav>button>span{
+    padding: 7px 10px;
+    background-color: white;
+    border-radius: 18px;
+}
+.heading{
+
+    height: 40vh;
+    width: 100%;
+    background-image: url("/Assets/Images/servimg1.png");
+    text-align: center;
+}
+.headyellow{
+    color: yellow;
+    font-family: 'Oswald';
+    font-size:900;
+    font-weight: bold;
+    padding: 45px;
+}
+.para{
+    color:white;
+    font-family: 'inter';
+    font-size:larger;
+    font-weight: 300;
+}
+
+.image{
+   border: 1px solid gray;
+   border-radius: 10px;
+
+}
+.yellowbutton{
+    padding: 10px 23px 10px 5px;
+    background-color: orange;
+    border-radius: 30px;
+    border: none;
+}
+.yellowbutton>span{
+    padding: 7px 10px;
+    background-color: white;
+    border-radius: 18px;
+}
+.color{
+    color: orange;
+    font-size: xx-small;
+}
+.content{
+    margin: 45px 0px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+
+}
+.contentpara>h2,h4,p{
+    padding: 10px;
+    font-family: 'inter';
+    
+}
+.contentpara>h2,h4{
+    font-size: larger;
+}
+.transform{
+  color: white;
+    width:90vw;
+    height:63vh;
+    text-align: center;
+    background: url('/Assets/Images/backgrimage2.png');
+    margin-top: 50px;
+}
+.transform>h1{
+    padding: 50px 30px 0 0;
+    font-family: 'Oswald';
+    font-size: x-large;
+    font-weight: 500;
+
+}
+.special{
+    color: yellow;
+    
+}
+.innerclass{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.iconwithcon>img{
+    width: 300px;
+    height: 300px;
+}
+.iconwithcon>p{
+    width: 25%
+}
+.overallfooter{
+    width:90vw;
+    margin: auto;
+    height: 65vh;
+    background-color: #283451;
+    margin-top: 40px;
+    color: white;
+    font-family: 'Inter';
+    font-size: medium;
+
+}
+.iconwithcon{
+    width:32vw;
+}
+.iconwithcon>p{
+    width: 90%;
+}
+.links{
+    width:15vw;
+}
+.servicesl{
+    width: 20vw;
+} 
+.Contact{
+    width: 22vw ;
+}
+.iconwithcon>p{
+    padding: 20px 35px;
+    width: 90%;
+
+}
+.links>ul>li{
+    list-style-type: none;
+    padding: 15px 0px;
+   
+}
+.servicesl>ul>li{
+    list-style-type: none;
+    padding: 15px 0px;
+   
+}
+.Contact>ul>li{
+    list-style-type: none;
+    padding: 15px 0px;
+   
+}
+
+.overallfooter{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+.symbol{
+    color: orange;
+}
+
